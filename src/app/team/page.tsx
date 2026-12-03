@@ -33,7 +33,7 @@ export default function TeamPage() {
     <Section>
       <FadeIn>
         <SectionLabel text="Team" />
-        <SectionTitle>Who&apos;s building this</SectionTitle>
+        <SectionTitle level={1}>Who&apos;s building this</SectionTitle>
       </FadeIn>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-0.5 mt-10">
         <FadeIn delay={0.1}>
@@ -41,10 +41,10 @@ export default function TeamPage() {
             <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-[#00d4aa44] to-[#00d4aa11] flex items-center justify-center font-[var(--font-display)] font-extrabold text-lg text-[#00d4aa] mb-4">
               CW
             </div>
-            <h3 className="font-[var(--font-display)] text-base font-bold text-white mb-1">
+            <h2 className="font-[var(--font-display)] text-base font-bold text-white mb-1">
               Connor [Founder]
-            </h3>
-            <div className="font-[var(--font-mono)] text-[11px] text-[#5a6478] mb-3">
+            </h2>
+            <div className="font-[var(--font-mono)] text-[11px] text-[#7a8494] mb-3">
               Lead Researcher &amp; System Architect
             </div>
             <p className="font-[var(--font-body)] text-[13px] text-[#8892a4] leading-relaxed">

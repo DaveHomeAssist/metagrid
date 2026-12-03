@@ -11,7 +11,7 @@ export const COLORS = {
   accentMid: "#00d4aa66",
   text: "#e8eaf0",
   textMuted: "#8892a4",
-  textDim: "#5a6478",
+  textDim: "#7a8494",
   white: "#ffffff",
   warning: "#f59e0b",
   danger: "#ef4444",

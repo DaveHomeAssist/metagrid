@@ -32,7 +32,7 @@ export default function SafetyPage() {
     <Section>
       <FadeIn>
         <SectionLabel text="Safety & Compliance" />
-        <SectionTitle>Safety is architecture, not an afterthought</SectionTitle>
+        <SectionTitle level={1}>Safety is architecture, not an afterthought</SectionTitle>
         <SectionBody>
           Metagrid&apos;s safety model is built into every layer of the system — from
           beam confinement physics to real-time sensing to fail-safe design.
@@ -43,9 +43,9 @@ export default function SafetyPage() {
           <FadeIn key={s.title} delay={i * 0.1}>
             <div className="bg-[#12151c] rounded-lg border border-[#1f2533] p-8 h-full">
               <div className="text-2xl mb-4 text-[#00d4aa]">{s.icon}</div>
-              <h3 className="font-[var(--font-display)] text-base font-bold text-white mb-2.5">
+              <h2 className="font-[var(--font-display)] text-base font-bold text-white mb-2.5">
                 {s.title}
-              </h3>
+              </h2>
               <p className="font-[var(--font-body)] text-[13px] text-[#8892a4] leading-relaxed">
                 {s.desc}
               </p>

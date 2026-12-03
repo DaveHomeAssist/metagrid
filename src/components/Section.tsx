@@ -28,11 +28,19 @@ export function SectionLabel({ text }: { text: string }) {
   );
 }
 
-export function SectionTitle({ children }: { children: ReactNode }) {
+/** Section heading. `level={1}` marks the page title on pages whose hero is a section. */
+export function SectionTitle({
+  children,
+  level = 2,
+}: {
+  children: ReactNode;
+  level?: 1 | 2;
+}) {
+  const Heading = level === 1 ? "h1" : "h2";
   return (
-    <h2 className="font-[var(--font-display)] text-[clamp(28px,4vw,42px)] font-bold text-white mb-5 leading-[1.15] tracking-tight">
+    <Heading className="font-[var(--font-display)] text-[clamp(28px,4vw,42px)] font-bold text-white mb-5 leading-[1.15] tracking-tight">
       {children}
-    </h2>
+    </Heading>
   );
 }
 

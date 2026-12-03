@@ -73,7 +73,7 @@ export default function FAQClient() {
       <Section>
         <FadeIn>
           <SectionLabel text="FAQ" />
-          <SectionTitle>Common questions</SectionTitle>
+          <SectionTitle level={1}>Common questions</SectionTitle>
         </FadeIn>
         <div role="region" aria-label="Frequently asked questions" className="mt-8 max-w-[720px]">
           {FAQ_ITEMS.map((item, i) => (

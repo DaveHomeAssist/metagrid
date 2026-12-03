@@ -70,7 +70,7 @@ export default function TechnologyPage() {
     <Section>
       <FadeIn>
         <SectionLabel text="Technology" />
-        <SectionTitle>How it works</SectionTitle>
+        <SectionTitle level={1}>How it works</SectionTitle>
         <SectionBody>
           Three interlocking technology pillars form the Metagrid architecture.
           Each has clear build targets and validation gates.
@@ -84,9 +84,9 @@ export default function TechnologyPage() {
                 <span className="font-[var(--font-mono)] text-[11px] text-[#00d4aa] bg-[#00d4aa22] px-2 py-0.5 rounded">
                   0{i + 1}
                 </span>
-                <h3 className="font-[var(--font-display)] text-xl font-bold text-white">
+                <h2 className="font-[var(--font-display)] text-xl font-bold text-white">
                   {p.title}
-                </h3>
+                </h2>
               </div>
               <p className="font-[var(--font-body)] text-sm text-[#8892a4] leading-relaxed mb-6 max-w-[600px]">
                 {p.desc}

@@ -10,6 +10,7 @@ const SUITES = [
   ["t2-bridge.test.js", "R4: two-context project bridge round-trip + cross-tab + focus re-read"],
   ["t3-touch.test.js", "R11: pointer place/drag/undo/floor/delete + mobile chrome"],
   ["smoke.test.js", "vigorous end-to-end: boot integrity, app workflows, persistence reload, cross-app integration + adversarial module/store"],
+  ["t4-intent.test.js", "site reading memory: recording, audience inference, contact draft, retention, opt out"],
 ];
 
 let failed = 0;

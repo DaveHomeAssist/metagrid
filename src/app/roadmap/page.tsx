@@ -59,7 +59,7 @@ export default function RoadmapPage() {
     <Section>
       <FadeIn>
         <SectionLabel text="Roadmap" />
-        <SectionTitle>Milestones &amp; Funding Gates</SectionTitle>
+        <SectionTitle level={1}>Milestones &amp; Funding Gates</SectionTitle>
         <SectionBody>
           Each phase has measurable exit criteria. Funding unlocks the next stage
           of validated R&amp;D — no milestone, no next phase.
@@ -79,15 +79,15 @@ export default function RoadmapPage() {
                     <span className="font-[var(--font-mono)] text-[11px] text-[#00d4aa] tracking-[0.1em]">
                       {p.phase}
                     </span>
-                    <h3 className="font-[var(--font-display)] text-lg font-bold text-white mt-1">
+                    <h2 className="font-[var(--font-display)] text-lg font-bold text-white mt-1">
                       {p.title}
-                    </h3>
+                    </h2>
                   </div>
                   <div className="flex gap-2">
                     <span className="font-[var(--font-mono)] text-[11px] px-2.5 py-1 rounded bg-[#00d4aa22] text-[#00d4aa]">
                       {p.trl}
                     </span>
-                    <span className="font-[var(--font-mono)] text-[11px] px-2.5 py-1 rounded bg-[#5a647822] text-[#8892a4]">
+                    <span className="font-[var(--font-mono)] text-[11px] px-2.5 py-1 rounded bg-[#7a849422] text-[#8892a4]">
                       {p.timeline}
                     </span>
                   </div>

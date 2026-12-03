@@ -3,6 +3,7 @@ import { dmSans, ibmPlexSans, ibmPlexMono } from "@/lib/fonts";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import GridBackground from "@/components/GridBackground";
+import ReadingTracker from "@/components/ReadingTracker";
 import "./globals.css";
 
 // GitHub Pages serves this app under /metagrid, but Next.js does not
@@ -86,6 +87,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <GridBackground />
+        <ReadingTracker />
         <Nav />
         <main id="main-content" className="pt-[60px]">{children}</main>
         <Footer />

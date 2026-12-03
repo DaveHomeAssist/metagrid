@@ -16,7 +16,7 @@ export default function StatCard({
         {label}
       </div>
       {source && (
-        <div className="font-[var(--font-mono)] text-[10px] text-[#5a6478]">
+        <div className="font-[var(--font-mono)] text-[10px] text-[#7a8494]">
           {source}
         </div>
       )}

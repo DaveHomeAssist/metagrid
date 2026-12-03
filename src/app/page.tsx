@@ -9,7 +9,7 @@ export default function Home() {
       {/* Hero */}
       <Section className="pt-40 pb-20">
         <FadeIn>
-          <div className="font-[var(--font-mono)] text-xs text-[#5a6478] tracking-[0.12em] mb-6 flex items-center gap-4">
+          <div className="font-[var(--font-mono)] text-xs text-[#7a8494] tracking-[0.12em] mb-6 flex items-center gap-4">
             WIRELESS POWER INFRASTRUCTURE
             <span className="text-[10px] tracking-wider px-2.5 py-1 rounded border border-[#00d4aa66] text-[#00d4aa] bg-[#00d4aa22]">
               PATENT PENDING
@@ -55,7 +55,7 @@ export default function Home() {
               { label: "Seeking", value: "Pre-Seed Investment" },
             ].map((s) => (
               <div key={s.label} className="bg-[#12151c] py-5 px-6">
-                <div className="font-[var(--font-mono)] text-[10px] text-[#5a6478] tracking-[0.12em] mb-1.5">
+                <div className="font-[var(--font-mono)] text-[10px] text-[#7a8494] tracking-[0.12em] mb-1.5">
                   {s.label.toUpperCase()}
                 </div>
                 <div className="font-[var(--font-body)] text-sm text-[#e8eaf0] font-semibold">

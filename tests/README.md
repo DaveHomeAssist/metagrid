@@ -11,7 +11,7 @@ and exercise real behavior.
 
 ```bash
 npm ci
-npm run test:suite         # runs all five suites
+npm run test:suite         # runs all six suites
 # or individually:
 node tests/regression.test.js
 ```
@@ -25,6 +25,7 @@ node tests/regression.test.js
 | `t2-bridge.test.js` | Two jsdom contexts sharing one `localStorage`: panel publishes `circuits[]`/`loads[]`, planner assigns an item to a circuit via the real inspector dropdown, `circuitId` round-trips through `metagrid.project.v1`; cross-tab re-publish and focus re-read preserve the link. |
 | `t3-touch.test.js` | Pointer events: place / drag / undo / floor-switch / delete via the real handlers; mobile action bar + drawer toggle. |
 | `smoke.test.js` | End-to-end boot, persistence reload, app workflows, cross-app integration, and adversarial shared-store behavior. |
+| `t4-intent.test.js` | The marketing site's reading memory (`src/lib/intent.ts`, loaded as TypeScript by Node 22.18+): tracked-page allowlist, audience inference thresholds, contact draft limits, 30-day expiry, opt out and blocked storage. |
 
 ## Notes
 
