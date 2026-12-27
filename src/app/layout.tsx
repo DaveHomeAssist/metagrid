@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import GridBackground from "@/components/GridBackground";
 import ReadingTracker from "@/components/ReadingTracker";
 import "./globals.css";
+import "./research.css";
 
 // GitHub Pages serves this app under /metagrid, but Next.js does not
 // auto-prefix basePath onto metadata icons, so derive it explicitly.
@@ -26,12 +27,12 @@ export const metadata: Metadata = {
     icon: `${faviconBase}/favicon.svg`,
   },
   description:
-    "Metagrid is engineering a hierarchical, safety-first wireless power network using metamaterials and adaptive control — delivering utility-scale energy to remote AI data centers without traditional last-mile wiring.",
+    "Metagrid explores wireless power for remote AI data centers. The proposed architecture still needs experimental validation.",
   robots: { index: true, follow: true },
   openGraph: {
     title: "Metagrid — Wireless Power for AI Infrastructure",
     description:
-      "Engineering wireless power delivery for remote AI data centers using metamaterials and adaptive control. Patent pending.",
+      "Metagrid explores wireless power for remote AI data centers. The proposed architecture still needs experimental validation.",
     url: "https://davehomeassist.github.io/metagrid/",
     siteName: "Metagrid",
     type: "website",
@@ -48,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Metagrid — Wireless Power for AI Infrastructure",
     description:
-      "Engineering wireless power delivery for remote AI data centers using metamaterials and adaptive control.",
+      "Metagrid explores wireless power for remote AI data centers. The proposed architecture still needs experimental validation.",
     images: ["https://davehomeassist.github.io/metagrid/og-image.svg"],
   },
 };
@@ -60,7 +61,7 @@ const organizationJsonLd = {
   url: "https://davehomeassist.github.io/metagrid/",
   logo: "https://davehomeassist.github.io/metagrid/favicon.svg",
   description:
-    "Metagrid is engineering a hierarchical, safety-first wireless power network using metamaterials and adaptive control — delivering utility-scale energy to remote AI data centers without traditional last-mile wiring.",
+    "Metagrid explores wireless power for remote AI data centers. The proposed architecture still needs experimental validation.",
 };
 
 export default function RootLayout({
@@ -89,7 +90,7 @@ export default function RootLayout({
         <GridBackground />
         <ReadingTracker />
         <Nav />
-        <main id="main-content" className="pt-[60px]">{children}</main>
+        <main id="main-content" tabIndex={-1}>{children}</main>
         <Footer />
       </body>
     </html>

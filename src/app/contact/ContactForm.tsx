@@ -51,9 +51,9 @@ const CONTACT_INQUIRY_SUMMARIES: ReadonlyArray<{
   label: string;
   desc: string;
 }> = [
-  { value: "investor", label: "Investors & Strategic Partners", desc: "Request a call or download the investor brief." },
-  { value: "researcher", label: "Researchers & Advisors", desc: "Join our advisory network or propose a collaboration." },
-  { value: "press", label: "Press & Media", desc: "Access the press kit and subscribe to updates." },
+  { value: "investor", label: "Investors & Strategic Partners", desc: "Discuss the research plan or ask about a partnership." },
+  { value: "researcher", label: "Researchers & Advisors", desc: "Suggest a test or propose a collaboration." },
+  { value: "press", label: "Press & Media", desc: "Ask a question for a story." },
 ];
 
 /** Prompts for what each kind of inquiry usually needs. Hints only; nothing is typed for the visitor. */
@@ -245,8 +245,8 @@ export default function ContactForm() {
   return (
     <Section>
       <FadeIn>
-        <SectionLabel text="Get Involved" />
-        <SectionTitle level={1}>Invest in the grid of the future</SectionTitle>
+        <SectionLabel text="Contact / Concept stage" />
+        <SectionTitle level={1}>Contact <em>the team.</em></SectionTitle>
       </FadeIn>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-10">
         <FadeIn delay={0.1}>
@@ -284,7 +284,7 @@ export default function ContactForm() {
             className="bg-[#12151c] rounded-lg border border-[#1f2533] p-8 flex flex-col gap-4"
           >
             <div>
-              <label htmlFor="contact-name" className="sr-only">Your name</label>
+              <label htmlFor="contact-name" className="block text-sm mb-2">Your name</label>
               <input
                 id="contact-name"
                 placeholder="Your name"
@@ -305,7 +305,7 @@ export default function ContactForm() {
               )}
             </div>
             <div>
-              <label htmlFor="contact-email" className="sr-only">Email address</label>
+              <label htmlFor="contact-email" className="block text-sm mb-2">Email address</label>
               <input
                 id="contact-email"
                 placeholder="Email address"
@@ -327,7 +327,7 @@ export default function ContactForm() {
               )}
             </div>
             <div>
-              <label htmlFor="contact-type" className="sr-only">Inquiry type</label>
+              <label htmlFor="contact-type" className="block text-sm mb-2">Inquiry type</label>
               <select
                 id="contact-type"
                 aria-describedby={typeSuggested || draftRestored ? "contact-memory-note" : undefined}
@@ -366,7 +366,7 @@ export default function ContactForm() {
               </p>
             </div>
             <div>
-              <label htmlFor="contact-message" className="sr-only">Message</label>
+              <label htmlFor="contact-message" className="block text-sm mb-2">Message</label>
               <textarea
                 id="contact-message"
                 placeholder={CONTACT_MESSAGE_PLACEHOLDERS[form.type]}

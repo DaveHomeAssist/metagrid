@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { Section, SectionLabel, SectionTitle } from "@/components/Section";
 import FadeIn from "@/components/FadeIn";
@@ -11,39 +12,24 @@ interface FAQItem {
 
 const FAQ_ITEMS: ReadonlyArray<FAQItem> = [
   {
-    question: "Is this just wireless charging?",
-    answer:
-      "No. Wireless charging (like Qi) works at millimeters to centimeters. Metagrid is designing power transfer at room, building, and eventually campus scale — using fundamentally different physics and system architecture.",
+    question: "Has Metagrid powered a data center?",
+    answer: "This is a research concept. These pages provide no verified demonstration of power delivery to a data center.",
   },
   {
-    question: "Why AI data centers specifically?",
-    answer:
-      "AI companies are increasingly building data centers in remote locations to access cheap land and resources. But extending the grid to these sites takes 4–7 years and costs hundreds of millions. Wireless power transfer could bridge that gap on a fraction of the timeline.",
+    question: "Where would the energy come from?",
+    answer: "The proposed transmitter would draw electricity from an existing source. The wireless link would cover one segment of the route.",
   },
   {
-    question: "What's the status of the patent?",
-    answer:
-      "Our core technology is patent pending. We've filed for protection on the key innovations in metamaterial-based wireless power distribution and adaptive safety control architecture.",
+    question: "How far could it reach?",
+    answer: "Range is unresolved. A meaningful distance claim would need the input power, useful output, alignment and test conditions alongside it.",
   },
   {
-    question: "What stage is the technology at?",
-    answer:
-      "Metagrid is at concept stage. We have a detailed system architecture, safety model, and R&D plan — and we're seeking pre-seed investment to fund the first phase of bench-scale experimentation and validation.",
+    question: "Could people safely cross the path?",
+    answer: "That has not been established. The proposed sensing and shutdown mechanisms would need testing under normal and fault conditions.",
   },
   {
-    question: "How do you prevent harmful exposure?",
-    answer:
-      "Safety is built into the architecture: beam confinement via metamaterials, real-time occupancy sensing, hardware interlocks, and a default-OFF design. The system is engineered to meet or exceed all applicable exposure standards.",
-  },
-  {
-    question: "What's the timeline to a real-world pilot?",
-    answer:
-      "Our roadmap targets an integrated prototype demonstration in 24–36 months, with pilot environment deployment contingent on Phase 2 validation results and funding milestones.",
-  },
-  {
-    question: "How much funding are you seeking?",
-    answer:
-      "We're raising a pre-seed round of $250K–$500K to fund Phase 1: concept validation, metamaterial simulation, bench-scale experiments, and safety modeling. Each subsequent phase has defined funding gates tied to measurable milestones.",
+    question: "When could a site use it?",
+    answer: "There is no confirmed delivery date here. The proposed work begins with feasibility studies and controlled measurements.",
   },
 ];
 
@@ -72,8 +58,8 @@ export default function FAQClient() {
       />
       <Section>
         <FadeIn>
-          <SectionLabel text="FAQ" />
-          <SectionTitle level={1}>Common questions</SectionTitle>
+          <SectionLabel text="FAQ / Concept stage" />
+          <SectionTitle level={1}>Questions about <em>the concept.</em></SectionTitle>
         </FadeIn>
         <div role="region" aria-label="Frequently asked questions" className="mt-8 max-w-[720px]">
           {FAQ_ITEMS.map((item, i) => (
@@ -90,7 +76,7 @@ export default function FAQClient() {
                   <span className="font-[var(--font-display)] text-base font-semibold text-white">
                     {item.question}
                   </span>
-                  <span
+                  <span aria-hidden="true"
                     className="font-[var(--font-mono)] text-lg text-[#00d4aa] shrink-0 ml-4 transition-transform duration-200"
                     style={{ transform: open === i ? "rotate(45deg)" : "rotate(0deg)" }}
                   >
@@ -100,6 +86,7 @@ export default function FAQClient() {
                 <div
                   id={`faq-panel-${i}`}
                   role="region"
+                  aria-hidden={open !== i}
                   aria-labelledby={`faq-header-${i}`}
                   className="grid transition-[grid-template-rows] duration-300 ease-out"
                   style={{ gridTemplateRows: open === i ? "1fr" : "0fr" }}
@@ -114,6 +101,7 @@ export default function FAQClient() {
             </FadeIn>
           ))}
         </div>
+        <Link className="mg-action" href="/contact">Ask the team →</Link>
       </Section>
     </>
   );
